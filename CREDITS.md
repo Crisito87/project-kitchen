@@ -2,7 +2,7 @@
 
 ## Human leadership
 
-**Cris — Project Lead & Localization Director.** Cris directed the English localization, reviewed the visual presentation, played the release build in DuckStation and granted final acceptance.
+**Cris — Project Lead & Localization Director.** Cris directed the English localization, reviewed the visual presentation, playtested English 1.0 in DuckStation and approved both English 1.0 and 1.0.1 for release.
 
 ## AI-assisted contributions
 

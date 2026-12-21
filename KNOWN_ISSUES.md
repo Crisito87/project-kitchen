@@ -8,7 +8,13 @@ The original Japanese voice performances and music remain intact. The title logo
 
 Some original Japanese captions were part of the illustration itself. The translation reconstructs the small areas those letters covered. Shapes and colours in those areas approximate the hidden artwork.
 
-## What was tested
+## English 1.0.1
+
+The focused editorial review covers the revised passages and related terminology. PCSX-ReARMed checks used controller replays, checkpoints and a disposable copy of an earned Story save. Three display checks selected messages directly in emulator memory. These cover the Auto Load notice, the alien’s wordplay and a late narration passage. They establish how the text displays. The exact Auto Load interruption was not reproduced through ordinary play.
+
+All 61 regression tests passed. A comparison against English 1.0 found 20 updated text records on 17 sectors. No change was made to game code, save handling, graphics or sound. Cris approved English 1.0.1. A copy of an earned Story save loaded in both versions. DuckStation testing below applies to 1.0.
+
+## Prior English 1.0 evidence
 
 | Check | Result |
 | --- | --- |

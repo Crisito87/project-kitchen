@@ -2,7 +2,11 @@
 
 ## Which file do I download?
 
-Choose **[Project_Kitchen_English_1.0.zip](https://github.com/Crisito87/project-kitchen/releases/download/v1.0.0/Project_Kitchen_English_1.0.zip)** under the [English 1.0 release](https://github.com/Crisito87/project-kitchen/releases/tag/v1.0.0). GitHub’s automatic source archives omit the BPS. The patch requires your own Japanese copy of the game.
+Choose **[Project_Kitchen_English_1.0.1.zip](https://github.com/Crisito87/project-kitchen/releases/download/v1.0.1/Project_Kitchen_English_1.0.1.zip)** under the [English 1.0.1 release](https://github.com/Crisito87/project-kitchen/releases/tag/v1.0.1). GitHub’s automatic source archives omit the BPS. The patch requires your own Japanese copy of the game.
+
+## How do I upgrade from English 1.0?
+
+Apply the full 1.0.1 BPS to a clean Japanese BIN in a new folder. Keep your original memory card backed up. [English 1.0](https://github.com/Crisito87/project-kitchen/releases/tag/v1.0.0) and its [checksums](RELEASE_NOTES.md) are still available.
 
 ## My patcher reports a checksum mismatch. What should I check?
 
@@ -10,7 +14,7 @@ Check the original **BIN** before patching. It must be the 555,166,080-byte Japa
 
 ## Why does the patch mention RC1?
 
-The BPS retains its internal production label. Cris approved that exact build for English 1.0. The [published checksums](RELEASE_NOTES.md) identify the stable release.
+The ZIP was prepared before final acceptance. Its documents still refer to a candidate and the BPS retains its RC1 label. Cris approved those exact bytes for English 1.0.1. Compare the [published checksums](RELEASE_NOTES.md) to verify your copy.
 
 ## Do I need to patch the films separately?
 
@@ -22,7 +26,7 @@ Set port 1 to an analog DualShock, enable analog mode and map both sticks. Press
 
 ## Can I keep my Story save?
 
-An existing Story save loaded successfully in PCSX-ReARMed. Back up your memory card before playing. If your emulator creates a blank card for the new filename, select a copy of your existing card. The reload check covered a memory-card save. Emulator save states depend on the emulator and build.
+An existing Story save loaded successfully in PCSX-ReARMed with English 1.0.1. Back up your memory card before playing. If your emulator creates a blank card for the new filename, select a copy of your existing card. The reload check covered a memory-card save. Emulator save states depend on the emulator and build.
 
 ## Where can I see the translation in play?
 

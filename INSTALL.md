@@ -1,4 +1,4 @@
-# Installing Ore no Ryouri — English Translation v1.0
+# Installing Ore no Ryouri — English Translation v1.0.1
 
 ## 1. Identify the Japanese disc
 
@@ -21,30 +21,30 @@ To check a file, substitute its path for `filename` in the command for your syst
 
 ## 2. Apply the patch
 
-1. Extract [Project_Kitchen_English_1.0.zip](https://github.com/Crisito87/project-kitchen/releases/tag/v1.0.0). Check the [archive SHA-256](RELEASE_NOTES.md) and back up your original BIN, CUE and memory card.
-2. Open a BPS patcher such as Floating IPS. Choose **Apply Patch** and select `Project_Kitchen_English_1.0.bps`.
+1. Check the [archive SHA-256](RELEASE_NOTES.md) and extract [Project_Kitchen_English_1.0.1.zip](https://github.com/Crisito87/project-kitchen/releases/download/v1.0.1/Project_Kitchen_English_1.0.1.zip) into a fresh folder. Back up your original BIN, CUE and memory card.
+2. Open a BPS patcher such as Floating IPS. Choose **Apply Patch** and select `Project_Kitchen_English_1.0.1.bps`.
 3. Choose the verified Japanese **BIN** as the input. Use the file picker’s **All files** option if needed. A CUE, CHD, ISO or previously translated image cannot serve as the input. Keep checksum validation enabled.
-4. Save to a separate folder as `Ore no Ryouri (English v1.0).bin`. The BPS includes the English movie captions. No second patch is needed.
+4. Save to a separate folder as `Ore no Ryouri (English v1.0.1).bin`. The BPS includes the English movie captions. No second patch is needed.
 5. Verify the result below. Stop if the BIN hash differs and recheck the original track and patch.
 
 | File | SHA-256 |
 | --- | --- |
-| Project_Kitchen_English_1.0.bps | `6ff1b9f5632e5999b1715cfb1668d37cce23c6dd4b029328d17afb09d029d74b` |
-| Ore no Ryouri (English v1.0).bin | `233f1ec6b3c3d9471a8b397baaf8310971a64cac11ecafa57b02b7d8d3e96ea3` |
+| Project_Kitchen_English_1.0.1.bps | `bba96e024e9dc314439e9a265dbe10eb8c15e7ed8a802a739d9cdfcbaa3f1e0d` |
+| Ore no Ryouri (English v1.0.1).bin | `af790760ef2ee7e40c42b6b9be5130aa2df8ed13d8e84d0862f96d4a8d78cf21` |
 
-The English BIN is 555,166,080 bytes with CRC32 `64670e25` and SHA-1 `28f32a4177024cab9504010370ed57494d61166c`. Some patchers display the internal label “Project Kitchen v1.0 English RC1”. This is the exact patch approved for the stable v1.0 release.
+The English BIN is 555,166,080 bytes with CRC32 `ff1994b0` and SHA-1 `f973ab56c7c7201027d4a08aa9b5f93b5c5fb91a`. Some patchers display the internal label “Project Kitchen v1.0.1 English RC1”. Cris approved this exact patch for stable English 1.0.1. [Why does the ZIP mention RC1?](FAQ.md)
 
 ## 3. Point a copy of your CUE at the new BIN
 
-Copy your CUE into the new folder. Rename the copy to `Ore no Ryouri (English v1.0).cue`. Open that copy in a plain-text editor and update the quoted BIN filename on the first line. Keep the track and index lines unchanged.
+Copy your CUE into the new folder. Rename the copy to `Ore no Ryouri (English v1.0.1).cue`. Open that copy in a plain-text editor and update the quoted BIN filename on the first line. Keep the track and index lines unchanged.
 
 ```text
-FILE "Ore no Ryouri (English v1.0).bin" BINARY
+FILE "Ore no Ryouri (English v1.0.1).bin" BINARY
   TRACK 01 MODE2/2352
     INDEX 01 00:00:00
 ```
 
-The exact three lines above, saved as ASCII with Windows CRLF endings including the final newline, have SHA-256 `7bf4ffc37db987ed0fd93466bdf3ae4500db40b9d417d4d23178d7a5b2924c44`. Check that the editor did not append `.txt`.
+The exact three lines above, saved as ASCII with Windows CRLF endings including the final newline, have SHA-256 `edfea415e644645d06a562ccae6658f413b9866d329117fbf6334f59a380b113`. Check that the editor did not append `.txt`.
 
 ## 4. Start the game
 

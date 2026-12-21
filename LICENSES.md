@@ -2,7 +2,7 @@
 
 ## Project Kitchen contributions
 
-Project Kitchen offers the English 1.0 patch and documentation free of charge. The project has not published a separate open-source or Creative Commons licence for its original translation work, graphical edits or documentation. This notice grants no new reuse or redistribution rights. For questions about reusing project contributions, contact the maintainers through [GitHub Issues](https://github.com/Crisito87/project-kitchen/issues).
+Project Kitchen offers the English patch and documentation free of charge. The project has not published a separate open-source or Creative Commons licence for its original translation work, graphical edits or documentation. This notice grants no new reuse or redistribution rights. For questions about reusing project contributions, contact the maintainers through [GitHub Issues](https://github.com/Crisito87/project-kitchen/issues).
 
 ## Original game and screenshots
 

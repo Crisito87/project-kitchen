@@ -15,7 +15,7 @@
 | DuckStation and PCSX-ReARMed | Emulator playback and compatibility checks |
 | edccchk | Independent checks of disc sector integrity |
 
-The English 1.0 ZIP contains no third-party executables, libraries, font files, emulators or BIOS files. The tools and fonts retain their respective authors’ terms.
+The English 1.0 and 1.0.1 ZIPs contain no third-party executables, libraries, font files, emulators or BIOS files. The tools and fonts retain their respective authors’ terms.
 
 ## Applying the patch
 
