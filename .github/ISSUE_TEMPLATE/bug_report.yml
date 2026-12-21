@@ -1,0 +1,42 @@
+name: Bug report
+description: Report a reproducible problem with the English patch for Ore no Ryouri.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check [installation and hashes](https://github.com/Crisito87/project-kitchen/blob/main/INSTALL.md) and [known limitations](https://github.com/Crisito87/project-kitchen/blob/main/KNOWN_ISSUES.md) first.
+        This report will be public. Leave out personal details, game images, BIOS files, memory cards, save states and extracted assets.
+  - type: input
+    id: edition
+    attributes:
+      label: Translation version and disc serial
+      placeholder: English 1.0, SCPS-10099
+    validations:
+      required: true
+  - type: textarea
+    id: hashes
+    attributes:
+      label: BIN checksums
+      description: Include the original and patched BIN SHA-256 values if available. Label each value.
+  - type: textarea
+    id: setup
+    attributes:
+      label: Emulator or hardware
+      description: Include emulator version, renderer and controller settings, or console and display details.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include game mode, difficulty, restaurant, actions and whether you started fresh, loaded a memory card or resumed a checkpoint.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behaviour
+      description: For text problems, quote the line and identify the speaker. A screenshot of the problem is welcome.
+    validations:
+      required: true

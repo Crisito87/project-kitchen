@@ -2,7 +2,7 @@
 
 ## English Translation v1.0
 
-First public release of Project Kitchen for *Ore no Ryouri* on PlayStation.
+Released on December 21, 2026. [English 1.0](RELEASE_NOTES.md) is the first public release of Project Kitchen for *Ore no Ryouri* on PlayStation.
 
 - Translates menus, options, Story dialogue, cooking lessons, orders, results and Rankings labels.
 - Adds English captions to the illustrated Story sequences and 43 movie cues, including the endings and staff-roll sequences.
