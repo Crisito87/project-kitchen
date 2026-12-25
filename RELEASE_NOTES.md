@@ -1,27 +1,43 @@
-# Ore no Ryouri — English Translation v1.0.1
+# Ore no Ryouri — English Translation v1.0.2
 
-[Stable GitHub release](https://github.com/Crisito87/project-kitchen/releases/tag/v1.0.1) · December 21, 2026 · `v1.0.1`
+[GitHub release](https://github.com/Crisito87/project-kitchen/releases/tag/v1.0.2) · `v1.0.2`
 
-## Version 1.0.1 — Linguistic Improvements
+## Version 1.0.2 — Gameplay Instructions and Display
 
-Following an independent AI-assisted review of the Japanese text, this maintenance release improves several gameplay instructions and selected Story Mode passages.
+This maintenance release follows a second AI-assisted review against the Japanese, checked in the running game.
 
-- Corrected the stick motions for Rowing and Crab Remote, the mushroom peeling target, the parfait rotation speed and the Slice Daikon objective.
-- Corrected the Auto Load message so it reports when loading stops.
-- Fixed the diner’s Wash Dishes lesson label and the Cash and Wash entries in Versus Rankings.
-- Restored the Frog Army’s plan to conquer Coo-Kingdom through cooking and clarified where the castle stands.
-- Made the name “Knife of Justice” consistent across the story.
-- Clarified Squid’s predicament, the diary’s location, a Japanese pun and the hero’s departure.
+- **Corrected instructions.** The Crab Remote veer now goes the right way: the left stick turns harder, so equal tilt drifts right. The rules also explain how to move forward. Ramen chops go down, then diagonally down-left. Batching uses the newest ticket in the ramen duel and FoodFast. Batching tickets turn red, tempura coating ends when you let go, and every castle udon step can be batched.
+- **Direction arrows.** Lesson text shows ← → ↑ ↓ where earlier versions left the Japanese characters 左, 右, 上 and 下 inside English sentences.
+- **Translated graphics.** The Crab Remote movement display now reads “Going forward?...”, “Turning right?...” and “Turning left!...”.
+- **Display fixes.** Lessons and Hazards menu entries fit their rows. Clipped or run-together lines in the Make Ramen demo, Chop Drill, the Batching lesson and the Edo story are fixed. Several Story lines were corrected.
 
-The original Japanese voices, music, sound effects and gameplay are preserved. The save format is unchanged. An existing Story memory-card save loaded successfully in PCSX-ReARMed.
+See the [changelog](CHANGELOG.md) for the full list. The original Japanese voices, music, sound effects, controls, difficulty, timing and save format are unchanged.
 
 ## Installation
 
-**[Download Project_Kitchen_English_1.0.1.zip](https://github.com/Crisito87/project-kitchen/releases/download/v1.0.1/Project_Kitchen_English_1.0.1.zip)** · 89,803,440 bytes
+**[Download Project_Kitchen_English_1.0.2.zip](https://github.com/Crisito87/project-kitchen/releases/download/v1.0.2/Project_Kitchen_English_1.0.2.zip)** · 89,814,093 bytes
 
-Apply the included BPS once to a clean Japanese *Ore no Ryouri* BIN (SCPS-10099, MODE2/2352, 555,166,080 bytes). If you use English 1.0, start again from your original Japanese BIN. Keep your old installation and back up your memory card. [Installation and verification](INSTALL.md)
+Apply the included BPS once to a clean Japanese *Ore no Ryouri* BIN (SCPS-10099, MODE2/2352, 555,166,080 bytes). If you use an earlier English version, start again from your original Japanese BIN. Keep your old installation and back up your memory card. [Installation and verification](INSTALL.md)
 
-Cris approved this exact archive for stable release. The internal RC1 label and references to pending approval in the bundled documents date from preparation. The [online documentation](README.md) reflects final approval.
+| File | SHA-256 |
+| --- | --- |
+| Project_Kitchen_English_1.0.2.zip | `608700509084bcd5c7a3050c76be7ae5774376aee7d40858703c9da0a3da7c6c` |
+| Project_Kitchen_English_1.0.2.bps | `dcfd013c752d6778dbe7757d7640ac78bb071e721d0b4d8e9f24bc397ed3c4f2` |
+| English 1.0.2 BIN | `f35923698ebf3eaed456954eb82ed8ab4faa65fa30c781190cc361c69766a2ae` |
+
+## Verification
+
+The update revises 72 text records, adds four arrow glyphs and translates three status graphics. Compared with English 1.0.1, 62 sectors changed. All 79 regression tests passed. All 236,040 sectors passed with zero errors or warnings, and all 110,216 audio and XA sectors matched retail. Independent application of the packaged patch reproduced the approved BIN byte for byte.
+
+Every revised line and graphic was checked in the game’s own renderer: 43 on ordinary play routes and 36 through controlled emulator fixtures. Crab Remote, Chop Drill and Pour Beer instructions were checked with real stick input. Saving, loading and overwriting a memory card passed in PCSX-ReARMed. A DuckStation smoke test covered boot, saving, reloading after a restart, Crab Remote and a lesson.
+
+The review did not cover every line. The script has not undergone independent human Japanese-language review. See [compatibility and testing limits](KNOWN_ISSUES.md) and [credits](CREDITS.md).
+
+[English 1.0.1](https://github.com/Crisito87/project-kitchen/releases/tag/v1.0.1) and [English 1.0](https://github.com/Crisito87/project-kitchen/releases/tag/v1.0.0) remain available.
+
+## English 1.0.1 archive and checksums
+
+[GitHub release](https://github.com/Crisito87/project-kitchen/releases/tag/v1.0.1) · December 21, 2026 · `v1.0.1`
 
 | File | SHA-256 |
 | --- | --- |
@@ -29,15 +45,7 @@ Cris approved this exact archive for stable release. The internal RC1 label and 
 | Project_Kitchen_English_1.0.1.bps | `bba96e024e9dc314439e9a265dbe10eb8c15e7ed8a802a739d9cdfcbaa3f1e0d` |
 | English 1.0.1 BIN | `af790760ef2ee7e40c42b6b9be5130aa2df8ed13d8e84d0862f96d4a8d78cf21` |
 
-## Verification
-
-The update changes 20 text records. All 61 regression tests passed during maintenance. The last steering clarification received a targeted replay and final disc checks. All 236,040 sectors passed with zero errors or warnings. All 110,216 checked audio and XA sectors matched retail. Independent application of the packaged patch reproduced the approved BIN byte for byte.
-
-The focused review did not cover every line. The script has not undergone independent human Japanese-language review. See [compatibility and testing limits](KNOWN_ISSUES.md) and [credits](CREDITS.md).
-
-[English 1.0 remains available](https://github.com/Crisito87/project-kitchen/releases/tag/v1.0.0).
-
-Thank you to everyone who has played and supported Project Kitchen.
+The 1.0.1 ZIP is 89,803,440 bytes. Its BPS carries the internal label “Project Kitchen v1.0.1 English RC1”, and some of its bundled documents still say “candidate”. Cris approved those exact bytes for English 1.0.1.
 
 ## English 1.0 archive and checksums
 

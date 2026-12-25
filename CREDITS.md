@@ -2,7 +2,7 @@
 
 ## Human leadership
 
-**Cris — Project Lead & Localization Director.** Cris directed the English localization, reviewed the visual presentation, playtested English 1.0 in DuckStation and approved both English 1.0 and 1.0.1 for release.
+**Cris — Project Lead & Localization Director.** Cris directed the English localization, reviewed the visual presentation, playtested English 1.0 in DuckStation, approved English 1.0 and 1.0.1 for release and approved every 1.0.2 correction.
 
 ## AI-assisted contributions
 
@@ -10,8 +10,9 @@ ORCA’s Project Kitchen used AI extensively under Cris’s direction.
 
 - **Íris (ChatGPT / OpenAI)** — Project Planning, Localization Strategy & QA Coordination
 - **OpenAI Codex** — AI-assisted Translation, Reverse Engineering, Graphical Localization, Implementation & Automated QA
+- **Claude (Anthropic)** — English 1.0.2: AI-assisted Review against the Japanese, Reverse Engineering, Implementation, Runtime & Gameplay QA and Release Documentation
 
-Codex also assisted with gameplay capture and release documentation. Íris and Codex are AI assistants. Cris’s playtesting assessed the game in use. **The translated script has not undergone independent human Japanese-language review.** OpenAI does not endorse Project Kitchen.
+Codex also assisted with gameplay capture and the earlier release documentation. Íris, Codex and Claude are AI assistants. Cris’s playtesting assessed the game in use. **The translated script has not undergone independent human Japanese-language review.** OpenAI and Anthropic do not endorse Project Kitchen.
 
 ## Original game
 

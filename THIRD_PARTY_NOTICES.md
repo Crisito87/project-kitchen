@@ -14,8 +14,9 @@
 | FFmpeg | Media processing and showcase encoding |
 | DuckStation and PCSX-ReARMed | Emulator playback and compatibility checks |
 | edccchk | Independent checks of disc sector integrity |
+| chdman (MAME) | Lossless test images for compatibility checks |
 
-The English 1.0 and 1.0.1 ZIPs contain no third-party executables, libraries, font files, emulators or BIOS files. The tools and fonts retain their respective authors’ terms.
+The English 1.0, 1.0.1 and 1.0.2 ZIPs contain no third-party executables, libraries, font files, emulators or BIOS files. The tools and fonts retain their respective authors’ terms.
 
 ## Applying the patch
 

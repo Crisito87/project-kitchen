@@ -1,5 +1,36 @@
 # Changelog
 
+## Version 1.0.2 — Gameplay Instructions and Display
+
+[English 1.0.2](https://github.com/Crisito87/project-kitchen/releases/tag/v1.0.2) · `v1.0.2`
+
+This maintenance release follows a second AI-assisted review against the Japanese, checked in the running game. It focuses on instructions that pointed the wrong way, Japanese text that still appeared on screen and lines that did not fit.
+
+### Gameplay instructions
+
+- **Crab Remote:** the left stick turns the crab harder, so equal tilt drifts right. English 1.0.1 said the opposite. The rules also explain that balancing both sticks moves the crab forward. The setup note now asks you to place the pad face down, as in the diagram.
+- **Ramen:** chop by tilting {LS} down, then diagonally down and to the left. In the duel, batch from the rightmost ticket, which is the newest.
+- **FoodFast:** batch using the longest ticket, which is the newest. The previous text said the oldest.
+- **Batching lesson:** stop cooking before the tickets turn red. The previous text said blue.
+- **Traditional tempura:** tilt {RS} gently to coat the batter and let go to finish. Wait for the smoke before frying.
+- **Castle:** every udon step can be batched, not only the first two. Send Change when your rival’s diners leave. Udon that is too thick hurts to chew.
+- **Toy Stove:** the doneness counts are colour changes before you rock the pan. “Barely done” replaces “Light heat”.
+- **Burgers and potions:** wait for smoke rather than steam, move both sticks side to side, and tap both sticks inward together for the witch’s potion.
+
+### Direction arrows and graphics
+
+- Lesson text now shows ← → ↑ ↓ arrows where earlier versions displayed the Japanese direction characters 左, 右, 上 and 下 inside English sentences.
+- The Crab Remote movement display now reads “Going forward?...”, “Turning right?...” and “Turning left!...” beside the existing “No movement...”.
+
+### Story and labels
+
+- Corrected the result lines against the aliens, the Stand rival’s defeat, the Frog Army line in the ramen duel, the hotel ranking question, the bright sun in a diner backdrop, salted pasta water and the Gourmet reward, which is added to the Level option.
+- Lessons and Hazards menu entries now fit: Chop Drill, Pour Drill, Batching, Batch Pour, Hazards?, Dishes?, Dine-Dash?, Change?, Roaches?, Drunks? and Duel Tips.
+- Fixed clipped or run-together lines in the Make Ramen demo, the Chop Drill praise, the Batching lesson and the Edo story.
+- Versus Rankings now calls the potato game Spud, so it no longer shares the name Peel.
+
+The update revises 72 text records, adds four arrow glyphs and translates three status graphics. The original Japanese voices, music, sound effects, controls, difficulty, timing and save format are unchanged.
+
 ## Version 1.0.1 — Linguistic Improvements
 
 [English 1.0.1](https://github.com/Crisito87/project-kitchen/releases/tag/v1.0.1) · December 21, 2026

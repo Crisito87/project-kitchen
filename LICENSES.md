@@ -14,4 +14,4 @@ The release archive contains a BPS patch and documentation. Players supply their
 
 The [third-party notices](THIRD_PARTY_NOTICES.md) identify the tools used in production and testing. Their own licences apply to those tools.
 
-This free, unofficial fan translation has no affiliation with or endorsement from Sony Computer Entertainment, Argent (Agenda), OpenAI or the original rights holders.
+This free, unofficial fan translation has no affiliation with or endorsement from Sony Computer Entertainment, Argent (Agenda), OpenAI, Anthropic or the original rights holders.
