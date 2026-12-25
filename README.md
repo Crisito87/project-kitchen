@@ -1,6 +1,6 @@
 # Project Kitchen — English patch for *Ore no Ryouri* (PS1)
 
-[**Download 1.0.2**](https://github.com/Crisito87/project-kitchen/releases/tag/v1.0.2) · [Report a bug](https://github.com/Crisito87/project-kitchen/issues) · [Install](INSTALL.md) · [FAQ](FAQ.md) · [Known issues](KNOWN_ISSUES.md)
+[**Download the current stable release (1.0.2)**](https://github.com/Crisito87/project-kitchen/releases/tag/v1.0.2) · [Report a bug](https://github.com/Crisito87/project-kitchen/issues) · [Install](INSTALL.md) · [FAQ](FAQ.md) · [Known issues](KNOWN_ISSUES.md)
 
 In *Ore no Ryouri* (俺の料理), the two analog sticks are your hands. Slice the onions, keep an eye on the noodles and pour a beer without letting the foam spill over. Then do it all at once as the orders pile up.
 
@@ -12,26 +12,28 @@ Project Kitchen is a free, unofficial English fan translation of the 1999 Japane
 
 ## Screenshots
 
-These screenshots were captured from English 1.0.
+Captured from English 1.0.2.
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="images/title.png" alt="Japanese title logo and English Start prompt" width="100%"><br><sub>Title screen</sub></td>
-<td width="50%" align="center"><img src="images/story.png" alt="The hero tells the diner owner he came to fight frogs" width="100%"><br><sub>Story dialogue</sub></td>
+<td width="50%" align="center"><img src="images/english-1.0.2/title.png" alt="Title screen" width="100%"><br><sub>Title screen</sub></td>
+<td width="50%" align="center"><img src="images/english-1.0.2/opening.png" alt="Normal Story opening film" width="100%"><br><sub>Normal Story opening film</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="images/frog-army.png" alt="English captions introduce the Frog Army in Frog Year 20XX" width="100%"><br><sub>Easy Story · The Frog Army</sub></td>
-<td align="center"><img src="images/contest.png" alt="Paris cooking contest photo with English captions" width="100%"><br><sub>Normal Story · Opening film</sub></td>
+<td width="50%" align="center"><img src="images/english-1.0.2/story-menu.png" alt="Story menu" width="100%"><br><sub>Story menu</sub></td>
+<td width="50%" align="center"><img src="images/english-1.0.2/lessons.png" alt="Lessons menu" width="100%"><br><sub>Lessons menu</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="images/now-open.png" alt="Gold Now open! banner beneath the diner sign" width="100%"><br><sub>Diner · Now open!</sub></td>
-<td align="center"><img src="images/foodfast.png" alt="Preparing a burger while the next order waits" width="100%"><br><sub>FoodFast · 3-Minute Cooking</sub></td>
+<td width="50%" align="center"><img src="images/english-1.0.2/chop-drill.png" alt="Chop Drill direction arrows" width="100%"><br><sub>Chop Drill direction arrows</sub></td>
+<td width="50%" align="center"><img src="images/english-1.0.2/crab-remote-rules.png" alt="Corrected Crab Remote steering instructions" width="100%"><br><sub>Corrected Crab Remote steering instructions</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="images/stage-clear.png" alt="The Master congratulates Tadao after the duel" width="100%"><br><sub>Stage Clear · The Master and Tadao</sub></td>
-<td align="center"><img src="images/candy-shop.png" alt="Selecting Rowing in the Candy Shop" width="100%"><br><sub>Candy Shop · Rowing</sub></td>
+<td width="50%" align="center"><img src="images/english-1.0.2/crab-remote-display.png" alt="English Crab Remote movement display" width="100%"><br><sub>English Crab Remote movement display</sub></td>
+<td width="50%" align="center"><img src="images/english-1.0.2/toy-stove-rules.png" alt="Toy Stove colour-change instructions" width="100%"><br><sub>Toy Stove colour-change instructions</sub></td>
 </tr>
 </table>
+
+[See the original English 1.0 gallery](https://github.com/Crisito87/project-kitchen/blob/v1.0.0/README.md#screenshots).
 
 ## Gameplay video
 
@@ -39,7 +41,7 @@ These screenshots were captured from English 1.0.
 
 This 13½-minute showcase combines edited gameplay sessions, controller replays, earned unlocks and resumed checkpoints. It covers both Story openings, cooking lessons, restaurant service and the Candy Shop without revealing the endings.
 
-## Status at a glance
+## Translation, compatibility and testing
 
 | Area | English 1.0.2 |
 | --- | --- |
@@ -49,7 +51,7 @@ This 13½-minute showcase combines edited gameplay sessions, controller replays,
 | Preserved | Japanese voices, music, sound effects, title logo and restaurant signs, plus the original controls, difficulty, timing and save format. Some packaging, decorative lettering, a ticket table label and prefilled names remain in Japanese. |
 | Executable | The patch updates text and graphics in `SCPS_100.99`, including menu labels and the loading caption. |
 | Tested | PCSX-ReARMed replays, gameplay input checks, controlled fixtures and memory-card save, load and overwrite for 1.0.2. A [DuckStation](KNOWN_ISSUES.md) smoke test covered boot, saving, reloading, Crab Remote and a lesson. |
-| Human acceptance | Cris approved English 1.0 and 1.0.1 for release and approved every 1.0.2 correction. |
+| Human acceptance | English 1.0 received human playtesting. English 1.0, 1.0.1 and the 1.0.2 corrections received human acceptance. |
 | Unverified | Physical PlayStation hardware, CRT display, a complete natural playthrough and exhaustive branch coverage |
 
 The [release checks](RELEASE_NOTES.md) passed all 79 regression tests. All 236,040 sectors were verified with zero errors or warnings, and all 110,216 audio and XA sectors matched the original.
@@ -73,11 +75,13 @@ The [release checks](RELEASE_NOTES.md) passed all 79 regression tests. All 236,0
 
 ## AI assistance
 
-**Cris** led the project and directed the localization. The team used AI extensively under his direction. **Íris (ChatGPT / OpenAI)** supported planning, localization strategy and QA coordination. **OpenAI Codex** assisted with translation, reverse engineering, graphical localization, implementation and automated testing. **Claude (Anthropic)** carried out the 1.0.2 review against the Japanese, traced the lesson direction routine, implemented the corrections and ran the runtime, gameplay and emulator checks.
+The project used extensive AI assistance under human direction. **Íris (ChatGPT / OpenAI)** supported planning, localization strategy and QA coordination. **OpenAI Codex** assisted with translation, reverse engineering, graphical localization, implementation and automated testing. **Claude (Anthropic)** carried out the 1.0.2 review against the Japanese, traced the lesson direction routine, implemented the corrections and ran the runtime, gameplay and emulator checks.
 
-Cris playtested English 1.0, approved English 1.0 and 1.0.1 for release and approved the 1.0.2 corrections. The 1.0.1 and 1.0.2 updates followed AI-assisted reviews against the Japanese. **The translated script has not undergone independent human Japanese-language review.** OpenAI and Anthropic do not endorse this project.
+The 1.0.1 and 1.0.2 updates followed AI-assisted reviews against the Japanese. **The translated script has not undergone independent human Japanese-language review.** OpenAI and Anthropic do not endorse this project.
 
 ## Credits and licence
+
+**Cris — Project Lead & Localization Director**
 
 See [credits and acknowledgments](CREDITS.md), [licensing of project contributions](LICENSES.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
